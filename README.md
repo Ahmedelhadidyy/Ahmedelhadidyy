@@ -4,6 +4,9 @@
 
 I build high-performance web applications at the intersection of design and code.
 
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Frontend+Developer;React+Developer;Next.js+Developer;Creative+Problem+Solver&center=true&width=800&height=50)](https://git.io/typing-svg)
+
 ---
 
 ## 🎯 What I Do
