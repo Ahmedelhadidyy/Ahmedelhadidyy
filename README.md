@@ -173,5 +173,3 @@ Let's build something great together 🚀
 ## 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=Ahmedelhadidyy&color=blue)
-
-Made with ❤️ in Egypt
