@@ -1,11 +1,32 @@
 # 👋 Hello, I'm Ahmed El Hadidy
 
+
 **Frontend Developer | React | Next.js | Creative Developer**
 
 I build high-performance web applications at the intersection of design and code.
 
-
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Frontend+Developer;React+Developer;Next.js+Developer;Creative+Problem+Solver&center=true&width=800&height=50)](https://git.io/typing-svg)
+
+
+---
+
+## 💼 Available For
+
+- Remote Frontend Positions
+- Freelance Projects
+- Contract Work
+- Startup Opportunities
+- UI/UX Focused Development
+
+---
+
+## 🚀 Tech Stack
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
 
 ---
 
@@ -60,6 +81,14 @@ https://github.com/Ahmedelhadidyy/Quick-currency-calc
 
 ---
 
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Ahmedelhadidyy&show_icons=true&theme=tokyonight)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=Ahmedelhadidyy&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmedelhadidyy&layout=compact&theme=tokyonight)
 ## 💻 Tech Stack
 
 ### Frontend
@@ -87,19 +116,21 @@ https://github.com/Ahmedelhadidyy/Quick-currency-calc
 
 ---
 
-## 🌟 Highlights
+## 🌟 Why Work With Me?
 
-✅ 89/100 Lighthouse Score
+✅ Built production-ready React & Next.js applications
 
-✅ Production-Ready Code
+✅ Strong UI/UX mindset from design collaboration
 
-✅ Type-Safe Development with TypeScript
+✅ Lighthouse Performance Score: 89/100
 
-✅ Responsive Design Across Devices
+✅ TypeScript-first development approach
 
-✅ Reusable Components & Clean Architecture
+✅ Responsive design across all screen sizes
 
-✅ Performance-Focused Development
+✅ Clean, maintainable, scalable code
+
+✅ Fast learner with strong problem-solving skills
 
 ---
 
@@ -113,15 +144,7 @@ https://github.com/Ahmedelhadidyy/Quick-currency-calc
 
 ---
 
-## 💼 Available For
 
-- Remote Frontend Positions
-- Freelance Projects
-- Contract Work
-- Startup Opportunities
-- UI/UX Focused Development
-
----
 
 ## 📫 Let's Connect
 
@@ -147,5 +170,8 @@ I'm interested in:
 Let's build something great together 🚀
 
 ---
+## 👀 Profile Views
+
+![](https://komarev.com/ghpvc/?username=Ahmedelhadidyy&color=blue)
 
 Made with ❤️ in Egypt
